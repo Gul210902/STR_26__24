@@ -1,0 +1,4 @@
+Parameter,Value,Unit,Basis
+structural_Gk,2.5,kN/m2,"DEMONSTRATION ASSUMPTION, same as A3 notebook: structural self-weight of the floor, NOT from the report"
+imposed_Qk,3.0,kN/m2,"DEMONSTRATION ASSUMPTION, same as A3 notebook: imposed floor load, NOT from the report"
+snow_on_top_storey_Sk,1.0,kN/m2,"Value of report_load_cases.csv snow_region_blue (report 3.3 Fig. 9), placed on the top column storey as a DEMONSTRATION, as in A3"
