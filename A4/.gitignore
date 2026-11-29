@@ -1,0 +1,10 @@
+# Local BIM models and sensitive project data
+*.ifc
+# Virtual environments / Python caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Generated analysis results (create at runtime)
+column_check/results/
