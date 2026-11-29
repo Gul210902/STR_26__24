@@ -3,11 +3,11 @@
 Group 24, focus area Structural Analysis, course 41934 Advanced BIM (DTU).
 Gulshan Kumar (s252589) and Aida Amirbabaei (s216201).
 
-The folder structure and `runall.py` come from the course "Week 11 IFC starter".
-Our own work is the analysis in `column_check/`. It turns our A3 tutorial
-(`A3/tutorial_A3.ipynb`) into a tool: the same input files, the same column
-classification and the same simplified method, so A3 and A4 give the same results
-for the same model.
+The runner structure is adapted from the course "Week 11 IFC starter".
+Our own work is in `column_check/`. It adapts the A3 tutorial
+(`../A3/tutorial_A3.ipynb`) into a callable Python tool using the same report
+inputs and similar simplified column calculations. The numerical results must
+be compared with the A3 notebook before claiming identical outputs.
 
 ## About the tool
 
@@ -35,12 +35,12 @@ It follows our tool diagram from A2e and the steps of the A3 tutorial:
 |---|---|---|
 | 1 | The IFC model is opened | `runall.py` (course starter) |
 | 2 | All 644 `IfcColumn` objects are read and sorted: existing concrete, jacket, glulam | `extract_columns` |
-| - | **Claim check:** existing columns compared with Table 6 | `check_claims` |
-| 2 | Proposed section of each physical column: Table 6 after jacketing for concrete, IFC profile for glulam. Jackets are not counted as extra columns | `proposed_members` |
-| 3 | DEMO floor region per storey, loads given to the nearest column, passed down storey by storey | `create_synthetic_floor_panels`, `allocate_panels`, `carry_down` |
-| 4 | Axial resistance: concrete `fcd*(Ac - As) + fyd*As`, glulam `A*fc0k*kmod/gamma_M` | `calculate_utilization` |
-| 5 | Utilization = `N_Ed / N_Rd` | `calculate_utilization` |
-| 6 | Result file with a status for every column | `analyse` |
+| 3 | **Claim check:** existing columns compared with Table 6 | `check_claims` |
+| 4 | Proposed section of each physical column: Table 6 after jacketing for concrete, IFC profile for glulam. Jackets are not counted as extra columns | `proposed_members` |
+| 5 | DEMO floor region per storey, loads given to the nearest column, passed down storey by storey | `create_synthetic_floor_panels`, `allocate_panels`, `carry_down` |
+| 6 | Axial resistance: concrete `fcd*(Ac - As) + fyd*As`, glulam `A*fc0k*kmod/gamma_M` | `calculate_utilization` |
+| 7 | Utilization = `N_Ed / N_Rd` | `calculate_utilization` |
+| 8 | Result file with a status for every column | `analyse` |
 
 The tool never changes the IFC model and never writes into the data folder.
 
@@ -53,13 +53,18 @@ The tool never changes the IFC model and never writes into the data folder.
 | `demo_floor_loads_DEMO.csv` | Structural and imposed floor load, snow on the top storey | The values that the A3 notebook writes in its code, moved to a file |
 
 ### How to run it
-1. Install Python and the packages: `python -m pip install -r requirements.txt`
+1. Use a compatible Python version and install the dependencies: `python -m pip install -r requirements.txt`.
 2. Put the model `26-08-STR.ifc` in this folder (do not upload it to GitHub), or anywhere else.
 3. Open `settings.py` and set the model path, for example `MODEL_PATH = r"26-08-STR.ifc"`.
-4. Open a terminal in the `A4` folder and run: `python runall.py`
-5. Open the newest `column_check/results/run-.../result.json`.
+4. Open a terminal in the `A4` folder and run: `python runall.py` (runs **only** `column_check`).
+5. Open the newly generated `column_check/results/run-.../result.json`.
 
-Tests: `python -m unittest discover -s tests`
+The IFC model is **not included** in the GitHub submission. The model stays on the
+user's computer and `settings.py` must point to its actual filename or path.
+For example, `python runall.py "D:/DTU/A4/26-08-STR.ifc"` overrides the setting.
+Do not commit private IFC models, generated Python caches or virtual environments.
+
+Tests: `python -m unittest discover -s tests` (includes column analysis and runner tests).
 
 ### What the result contains
 - `model`: number of columns by kind.
@@ -68,7 +73,7 @@ Tests: `python -m unittest discover -s tests`
 - `capacity_check`: method, assumptions used, summary, and for every physical column its section,
   loads, resistance, design load, utilization, status and which values were assumed.
 
-### Result for the model 26-08-STR.ifc
+### Previously recorded result for the model 26-08-STR.ifc
 Claim check (model and report only):
 - 644 columns: 194 existing concrete, 164 jacket objects, 286 glulam.
 - Size: 22 of 27 marks agree with Table 6. **S103, S113, S114 and S203 do not agree.**
@@ -76,7 +81,7 @@ Claim check (model and report only):
 - Length: 23 of 27 marks agree. S101, S104, S202 and S204 agree partly.
 - S112 and 240x240 are in the model but not in Table 6.
 
-Capacity check (DEMO, same numbers as A3):
+Capacity check (DEMO, previously recorded run):
 - 480 physical columns calculated (194 concrete, 286 glulam).
 - 54 demo ratios are above 1.0 (53 glulam, 1 concrete); the largest is 18.7.
   These high values come from the synthetic floor regions: a column at the edge of a region
@@ -89,6 +94,11 @@ Capacity check (DEMO, same numbers as A3):
 - No slenderness, no eccentricity, no beams, walls or slab load paths.
 - Reinforcement is not stored in the IFC model, so it is taken from Table 6.
 - Column kinds are recognised from the Revit family name.
+
+These are observations recorded in the supplied project README; after changes,
+run the tool locally to reproduce and verify them before publishing new results.
+Generated `result.json` files are intentionally not included in this source-only
+GitHub package; the runner writes a fresh result after successful execution.
 
 ## Advanced Building Design
 
@@ -107,4 +117,3 @@ architect who needs to know which columns grow because of a jacket.
 ## IDS
 `column_check/column_check.ids` checks that the model contains this information.
 Run it with `python check_ids.py` (needs `python -m pip install ifctester`).
-
