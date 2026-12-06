@@ -49,14 +49,54 @@ I am not yet sure whether I will use OpenBIM tools in my thesis, as I have not f
 
 I would like to work as a structural engineer, and I believe OpenBIM will play an important role in my professional career. The knowledge gained from this course could help me with structural modelling, analysis, automated design checks and collaboration with other engineering disciplines, depending on the projects and workflows I work with in the future.
 
-### Wrap up
+### Wrap up: my journey through A1–A5
 Throughout A1–A5, I developed a better understanding of OpenBIM and how it can support infrastructure projects through better information exchange, coordination between engineering disciplines and integration with structural analysis tools. The course introduced me to different OpenBIM tools, including Blender, Bonsai, Python and IfcOpenShell, and helped me understand how information stored in IFC models can be extracted, checked and used for engineering purposes. Through the assignments, I gained practical experience in identifying design inconsistencies, defining use cases, developing automated checks and sharing results with others. I also learned how OpenBIM can reduce repetitive work and improve collaboration throughout the design process. Overall, the course provided a useful foundation for applying OpenBIM in my future work as a structural engineer.
 
-## 2. Individual Reflection – Student 2
-- Learning Experience
-- Developing the Tutorial and Tool
-- Future Use of OpenBIM
-- Individual Wrap-up
+### 2. Individual Reflection – Aida Amirbabaei (s216201)
+
+### Tutorial Development Process
+
+**Did the course help me answer or define questions for my thesis?**
+Partly. I am in my first semester and my specialisation is structures, so I have not chosen my thesis topic yet. But the course made me ask how reliable the information is when a model and a report are made by different people, and how this can be checked automatically. This is a question I could take with me into a structural thesis.
+
+**Would I have preferred less choice in the use cases?**
+Yes. I would have preferred fewer choices. As a beginner, it took time to understand the options before I could start, and a shorter list would have helped me focus on the analysis sooner.
+
+**Was the number of tools OK?**
+For me there were many tools at the same time: Python, IfcOpenShell, the terminal, GitHub, IDS, BPMN, Miro and node-comply. The hardest one for me was Python. I had written code before, but only in MATLAB, so Python and its way of working with packages and files were new to me. I had not even used the command line (cmd) before this course; I learned it here for the first time.
+
+
+### Learning Experience
+
+**My level at the beginning and at the end.**
+When we started, I had never written Python; my only coding experience was in MATLAB. In our A2 README I rated my confidence in Python as 0 (Strongly Disagree). Looking at the Analyst rubric, I started below Level 1: I knew BIM models from Revit, but I had never looked at the IFC data behind them.
+
+I would place myself at the end between **Level 2 and Level 3**. I can run our standalone IfcOpenShell tool (`A4/column_check`), change the settings, run the tests and the IDS check, and read the result file. I understand what each function does (CAPT, CONN, CALC, CHEK, COMM) and how the data moves from the IFC model to `result.json`. I could not yet write a tool like this from an empty file on my own.
+
+The most important things I learned:
+- **IFC is data, not only geometry.** A column has a name, a type with a profile, a quantity set (the area and length of the column) and a storey. Our tool uses these to check a report.
+- **A model and a report can disagree.** Our claim check found that 4 of the 27 column types in Table 6 (S103, S113, S114, S203) have a different size in the model. Before this course I would have trusted both documents.
+- **An IDS can find gaps in a model.** Our IDS showed that two S204 columns have no length in the model. A tool should report missing information instead of turning it into a zero.
+- **Real data and assumptions must be kept apart.** Some loads and material values were not in the report we had, so we marked them clearly as DEMO values. The model-vs-report check uses only real data.
+- **Working together on GitHub.** I learned to work in a shared repository, upload files, commit, and use a permalink to point to one exact version of a result. I also drew our tool as connected function blocks in node-comply, linked to our code and result.
+
+**What else do I still need to learn?**
+I need to write Python myself, not only run and read it. I also need the structural part: a real Eurocode column check with buckling and bending, using the loads from the full report instead of assumed values.
+
+**How might I use OpenBIM in the future?**
+For checking that a model agrees with calculations and reports before hand-in, and for writing IDS requirements so that a model contains the information an engineer needs.
+
+### Future Use of OpenBIM
+
+**Am I likely to use OpenBIM tools in my thesis?**
+Maybe. I have not chosen my topic yet, but I find these tools very attractive. Once you learn them, using them feels like solving an engineering exercise, and when you solve it, it becomes really interesting.
+
+**Am I likely to use OpenBIM tools in my professional life in the next 10 years?**
+Yes. Model checking and data requirements (IDS) will become normal in engineering projects, and I now understand what happens behind these checks.
+
+### Wrap up: my journey through A1–A5
+
+In **A1** we looked at a model forensically and found that it does not always agree with what is claimed about it. In **A2** we chose our claim: the existing columns of Building 308 can carry the new floors, and we described the use case in BPMN. In **A3** we made a tutorial that reads the columns and calculates a simple axial utilization. In **A4** we turned it into a tool built on the course starter, compared the model with Table 6 of the structural report, added an IDS and tests, and presented it. In **A5** I see that the biggest change for me is not only learning Python. It is that I now look at a BIM model as information that can be checked, and I ask where each number comes from.
 
 
 ### Assignment Outcomes
