@@ -55,8 +55,9 @@ Possibly. I would like to work as a structural engineer, but I do not yet have a
 - Future Use of OpenBIM
 - Individual Wrap-up
 
-## 5. References to Assignment Outcomes
-- A3 Jupyter tutorial
-- A4 Python column_check tool
-- A4 demonstration results
-- A5 reflection
+## References to Assignment Outcomes
+
+- [A3 – Jupyter Tutorial](../A3/tutorial_A3.ipynb)
+- [A4 – Column Checking Tool](../A4/README.md)
+- [A4 – Python Runner and Tests](../A4a/README.md)
+- [A5 – Project Reflection](README.md)
