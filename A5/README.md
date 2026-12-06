@@ -10,9 +10,11 @@ At the beginning of the course, we had some experience with BIM modelling but li
 
 We would now place ourselves at the **Self Learner level, with demonstrated skills at the Analyst level**. In A3, we learned to extract and analyse IFC information using Python and IfcOpenShell. In A4, we applied this knowledge to develop a reusable column-checking tool, learning independently how to organise Python functions, automate structural checks, test our code and interpret the results. This process strengthened our ability to explore unfamiliar tools, solve programming problems and apply new methods, which reflects our progression towards the Self Learner level.
 
-We also explored collaborative information exchange using Speckle and function diagrams to understand how different analyses can be connected and their results shared. This helped us recognise the difference between traditional file-based workflows and more integrated approaches using data services and APIs.
+We also explored collaborative information exchange using Speckle and function diagrams to understand how different analyses can be connected and their results shared. This helped us recognise the difference between traditional file-based workflows and more integrated approaches.
 
 Although we have gained practical experience with OpenBIM analysis, we still need to develop our knowledge of advanced IFC data structures, API-based information exchange and the integration of BIM models with structural analysis software.
+
+In the future, I want to work as a structural engineer, and I believe OpenBIM will help me connect BIM models with structural analysis software, automate design checks and reduce manual modelling work. It could also improve collaboration with architects and other disciplines by making information exchange more efficient and reliable.
 
 ## 2. Individual Reflection – Gulshan Kumar (s252589)
 
