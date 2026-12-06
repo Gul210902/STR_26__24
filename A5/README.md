@@ -4,12 +4,14 @@
 ### Overview of Our Work
 Our group focused on structural analysis in the Advanced BIM course (41934), using OpenBIM methods to connect structural engineering information with an IFC building model. Our main objective was to investigate how column information could be extracted, analysed and checked against the structural report for DTU Building 308.
 
-### 4. Group Reflection and Feedback
-- Feedback received on our tutorial
-- Did our tool address the use case?
-- Application in design stages C and D
-- Limitations and possible improvements
+### Group Reflection and Feedback
+**Did the tool address the identified use case?**
 
+Yes, our `column_check` tool addressed the identified use case by extracting column information from the IFC model and comparing column dimensions and lengths with the structural report. It helped identify inconsistencies between the model and report and provided illustrative axial utilization calculations. The other group considered the tool useful, although we did not receive structured feedback.
+
+**At which stage of Advanced Building Design can the tool be used?**
+
+Our tool is mainly applicable in **Stage C (Outline Design)**, where structural systems are developed and coordinated with other disciplines. It can help identify differences between the IFC model and structural report, allowing the design team to review column information before proceeding to detailed design in Stage D.
 ## 1. Individual Reflection – Gulshan Kumar (s252589)
 
 ## Learning Experience
