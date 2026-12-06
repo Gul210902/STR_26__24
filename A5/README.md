@@ -6,11 +6,13 @@ Our group focused on structural analysis in the Advanced BIM course (41934), usi
 
 ### Our Learning Experience
 
-At the beginning of the course, We had some experience with BIM modelling but no knowledge of what is OpenBIM and IFC-based analysis means. Through the assignments, I developed my understanding of how building information can be extracted and used for structural engineering tasks and these information can be coordinated.
+At the beginning of the course, we had some experience with BIM modelling but limited knowledge of OpenBIM and IFC-based analysis. Through the assignments, we developed a better understanding of how building information can be extracted, analysed, shared and coordinated in project.
 
-I would now place ourself at the **Self Learner level, with demonstrated skills at the Analyst level**. In A3, I used Python and IfcOpenShell to extract column properties and perform simplified axial utilization calculations, demonstrating my analytical skills. In A4, I helped develop these calculations into a reusable Python tool, incorporating structural report comparisons, automated checks and testing. This experience improved my ability to learn and apply OpenBIM methods independently.
+We would now place ourselves at the **Self Learner level, with demonstrated skills at the Analyst level**. In A3, we learned to extract and analyse IFC information using Python and IfcOpenShell. In A4, we applied this knowledge to develop a reusable column-checking tool, learning independently how to organise Python functions, automate structural checks, test our code and interpret the results. This process strengthened our ability to explore unfamiliar tools, solve programming problems and apply new methods, which reflects our progression towards the Self Learner level.
 
-However, I still need more experience with advanced IFC data structures and connecting BIM models with structural analysis software.
+We also explored collaborative information exchange using Speckle and function diagrams to understand how different analyses can be connected and their results shared. This helped us recognise the difference between traditional file-based workflows and more integrated approaches using data services and APIs.
+
+Although we have gained practical experience with OpenBIM analysis, we still need to develop our knowledge of advanced IFC data structures, API-based information exchange and the integration of BIM models with structural analysis software.
 
 ## 2. Individual Reflection – Gulshan Kumar (s252589)
 
