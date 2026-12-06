@@ -4,6 +4,8 @@
 ## Overview of Our Work
 Our group focused on structural analysis in the Advanced BIM course (41934), using OpenBIM methods to connect structural engineering information with an IFC building model. Our main objective was to investigate how column information could be extracted, analysed and checked against the structural report for DTU Building 308.
 
+### 1. Individual Reflection – Gulshan Kumar (s252589)
+
 ## Our Learning Experience
 
 At the beginning of the course, we had some experience with BIM modelling but limited knowledge of OpenBIM and IFC-based analysis. Through the assignments, we developed a better understanding of how building information can be extracted, analysed, shared and coordinated in project.
@@ -29,9 +31,6 @@ No, I think the flexibility in choosing use cases was appropriate. It allowed us
 **Was the number of tools used in the course appropriate?**
 
 I think the number of tools was appropriate. We used almost all of them during our tutorial and tool development, as well as for collaboration with other groups. Each tool helped us understand different aspects of OpenBIM, so I would prefer to keep them all.
-
-
-## 2. Individual Reflection – Gulshan Kumar (s252589)
 
 ### 2.1 Learning Experience
 - Initial level and learning progress
