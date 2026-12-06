@@ -1,12 +1,18 @@
 # A5: Reflection
 ## Group 24 – Structural Analysis
 
-## 1. Introduction
-- Our structural analysis focus
-- Brief overview of A3 and A4
-- Links to the tutorial and Python tool
+## Overview of Our Work
+Our group focused on structural analysis in the Advanced BIM course (41934), using OpenBIM methods to connect structural engineering information with an IFC building model. Our main objective was to investigate how column information could be extracted, analysed and checked against the structural report for DTU Building 308.
 
-## 2. Individual Reflection – Student 1
+### Our Learning Experience
+
+At the beginning of the course, We had some experience with BIM modelling but no knowledge of what is OpenBIM and IFC-based analysis means. Through the assignments, I developed my understanding of how building information can be extracted and used for structural engineering tasks and these information can be coordinated.
+
+I would now place ourself at the **Self Learner level, with demonstrated skills at the Analyst level**. In A3, I used Python and IfcOpenShell to extract column properties and perform simplified axial utilization calculations, demonstrating my analytical skills. In A4, I helped develop these calculations into a reusable Python tool, incorporating structural report comparisons, automated checks and testing. This experience improved my ability to learn and apply OpenBIM methods independently.
+
+However, I still need more experience with advanced IFC data structures and connecting BIM models with structural analysis software.
+
+## 2. Individual Reflection – Gulshan Kumar (s252589)
 
 ### 2.1 Learning Experience
 - Initial level and learning progress
