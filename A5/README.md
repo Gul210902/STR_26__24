@@ -58,7 +58,7 @@ Possibly. I would like to work as a structural engineer, but I do not yet have a
 
 ### Assignment Outcomes
 
-Our project developed through three main assignments:
+This repository documents our OpenBIM work, from the A3 Jupyter tutorial to the A4 column-checking tool and our final A5 reflection.
 
 - **[A3 – Jupyter Tutorial](../A3/tutorial_A3.ipynb):** We developed a tutorial using Python and IfcOpenShell to extract column information from an IFC model and perform simplified structural calculations.
 - **[A4 – Column Checking Tool](../A4/README.md):** We developed the tutorial into a reusable Python tool to compare IFC column information with the structural report and perform illustrative axial utilization checks.
