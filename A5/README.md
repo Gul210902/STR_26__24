@@ -4,7 +4,7 @@
 ### Overview of Our Work
 Our group focused on structural analysis in the Advanced BIM course (41934), using OpenBIM methods to connect structural engineering information with an IFC building model. Our main objective was to investigate how column information could be extracted, analysed and checked against the structural report for DTU Building 308.
 
-## Tutorial Development Process
+### Tutorial Development Process
 
 **Did the process of the course enable you to answer or define questions that you might need later for tutorial?**
 
@@ -28,9 +28,9 @@ Yes, our `column_check` tool addressed the identified use case by extracting col
 
 Our tool is mainly applicable in **Stage C (Outline Design)**, where structural systems are developed and coordinated with other disciplines. It can help identify differences between the IFC model and structural report, allowing the design team to review column information before proceeding to detailed design in Stage D.
 
-## 1. Individual Reflection – Gulshan Kumar (s252589)
+### 1. Individual Reflection – Gulshan Kumar (s252589)
 
-## Learning Experience
+#### Learning Experience
 
 At the beginning of the course, I had some experience with BIM modelling but limited knowledge of OpenBIM and IFC-based analysis. Through the assignments, I developed a better understanding of how building information can be extracted, analysed, shared and coordinated in project.
 
@@ -43,7 +43,7 @@ Although I have gained practical experience with OpenBIM analysis, I still need 
 In the future, I want to work as a structural engineer, and I believe OpenBIM will help me connect BIM models with structural analysis software, automate design checks and reduce manual modelling work. It could also improve collaboration with architects and other disciplines by making information exchange more efficient and reliable.
 
 
-### Future Use of OpenBIM
+#### Future Use of OpenBIM
 
 I am not yet sure whether I will use OpenBIM tools in my thesis, as I have not finalised my research topic. I would like to focus on the seismic design of buildings, but I still need to explore whether OpenBIM will be relevant.
 
@@ -55,7 +55,6 @@ Possibly. I would like to work as a structural engineer, but I do not yet have a
 - Future Use of OpenBIM
 - Individual Wrap-up
 
-## References to Assignment Outcomes
 
 ### Assignment Outcomes
 
