@@ -7,11 +7,12 @@ Our group focused on structural analysis in the Advanced BIM course (41934), usi
 ### Group Reflection and Feedback
 **Did the tool address the identified use case?**
 
-Yes, our `column_check` tool addressed the identified use case by extracting column information from the IFC model and comparing column dimensions and lengths with the structural report. It helped identify inconsistencies between the model and report and provided illustrative axial utilization calculations. The other group considered the tool useful, although we did not receive structured feedback.
+Yes, our `column_check` tool addressed the identified use case by extracting column information from the IFC model and comparing column dimensions and lengths with the structural report. It helped identify inconsistencies and provided illustrative axial utilization calculations. We also connected our tool to the collaborative workflow through the Speckle tool diagram and shared our results in a JSON file for use by our structural engineering group. The other group considered the tool useful, although we did not receive structured feedback.
 
 **At which stage of Advanced Building Design can the tool be used?**
 
 Our tool is mainly applicable in **Stage C (Outline Design)**, where structural systems are developed and coordinated with other disciplines. It can help identify differences between the IFC model and structural report, allowing the design team to review column information before proceeding to detailed design in Stage D.
+
 ## 1. Individual Reflection – Gulshan Kumar (s252589)
 
 ## Learning Experience
