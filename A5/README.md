@@ -1,5 +1,4 @@
 # A5: Reflection
-### Course 41934 Advanced BIM
 ## Group 24 – Structural Analysis
 
 ## 1. Introduction
