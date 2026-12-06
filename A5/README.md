@@ -1,10 +1,16 @@
 # A5: Reflection
 ## Group 24 – Structural Analysis
 
-## Overview of Our Work
+### Overview of Our Work
 Our group focused on structural analysis in the Advanced BIM course (41934), using OpenBIM methods to connect structural engineering information with an IFC building model. Our main objective was to investigate how column information could be extracted, analysed and checked against the structural report for DTU Building 308.
 
-### 1. Individual Reflection – Gulshan Kumar (s252589)
+### 4. Group Reflection and Feedback
+- Feedback received on our tutorial
+- Did our tool address the use case?
+- Application in design stages C and D
+- Limitations and possible improvements
+
+## 1. Individual Reflection – Gulshan Kumar (s252589)
 
 ## Learning Experience
 
@@ -43,12 +49,6 @@ Possibly. I would like to work as a structural engineer, but I do not yet have a
 - Developing the Tutorial and Tool
 - Future Use of OpenBIM
 - Individual Wrap-up
-
-## 4. Group Reflection and Feedback
-- Feedback received on our tutorial
-- Did our tool address the use case?
-- Application in design stages C and D
-- Limitations and possible improvements
 
 ## 5. References to Assignment Outcomes
 - A3 Jupyter tutorial
