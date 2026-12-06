@@ -6,9 +6,9 @@ Our group focused on structural analysis in the Advanced BIM course (41934), usi
 
 ## Tutorial Development Process
 
-**Did the process of the course enable you to answer or define questions that you might need later for thesis?**
+**Did the process of the course enable you to answer or define questions that you might need later for tutorial?**
 
-I would like to focus my MSc thesis on the seismic design of buildings. However, I am not yet sure how directly the knowledge gained from this course will contribute to my thesis. The course introduced me to OpenBIM, IFC data extraction and automated structural checks, which could be useful if my thesis involves BIM-based structural modelling or data exchange with structural analysis software. I still need to explore how these methods might relate to my research topic.
+Yes, the course helped us identify and answer questions while developing our A3 Jupyter tutorial. We learned how to extract structural information from IFC models using Python and IfcOpenShell, connect it with structural report data, and perform simplified column calculations. The process also helped us understand the importance of checking model information and recognising the limitations of our assumptions, which guided the development of our A4 tool.
 
 **Would you have preferred less choice in selecting use cases?**
 
