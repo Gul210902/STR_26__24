@@ -49,6 +49,9 @@ I am not yet sure whether I will use OpenBIM tools in my thesis, as I have not f
 
 Possibly. I would like to work as a structural engineer, but I do not yet have a clear understanding of how extensively OpenBIM is used in the industry. I believe these tools could be useful for structural modelling, analysis and collaboration, depending on the projects and workflows I work with in the future.
 
+### Wrap up
+Throughout A1–A5, I developed a better understanding of OpenBIM and how it can support infrastructure projects through better information exchange, coordination between engineering disciplines and integration with structural analysis tools. The course introduced me to different OpenBIM tools, including Blender, Bonsai, Python and IfcOpenShell, and helped me understand how information stored in IFC models can be extracted, checked and used for engineering purposes. Through the assignments, I gained practical experience in identifying design inconsistencies, defining use cases, developing automated checks and sharing results with others. I also learned how OpenBIM can reduce repetitive work and improve collaboration throughout the design process. Overall, the course provided a useful foundation for applying OpenBIM in my future work as a structural engineer, although I still need to develop my programming skills and understanding of its practical applications in industry. 
+
 ## 2. Individual Reflection – Student 2
 - Learning Experience
 - Developing the Tutorial and Tool
