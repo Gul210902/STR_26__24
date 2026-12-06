@@ -49,7 +49,7 @@ I am not yet sure whether I will use OpenBIM tools in my thesis, as I have not f
 
 Possibly. I would like to work as a structural engineer, but I do not yet have a clear understanding of how extensively OpenBIM is used in the industry. I believe these tools could be useful for structural modelling, analysis and collaboration, depending on the projects and workflows I work with in the future.
 
-## 3. Individual Reflection – Student 2
+## 2. Individual Reflection – Student 2
 - Learning Experience
 - Developing the Tutorial and Tool
 - Future Use of OpenBIM
